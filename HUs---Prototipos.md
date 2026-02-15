@@ -1,3 +1,5 @@
+La vista al prototipo completo puede ser accedida a través de [este enlace](https://www.figma.com/make/ZdLJ4NfxxNPxIdAmAWMEfr/Marketplace-para-universitarios?t=O3aw4Ix49SJKzhV2-1).
+
 | Historia de usuario + Criterios de aceptación | Desarrollado por | Imagen | Enlace |
 |---|---|---|---|
 | **HU-01 – Como comprador, quiero guardar productos en una lista de favoritos, para comprarlos y revisarlos más tarde antes de tomar una decisión de compra.** <br><br> **Criterios de aceptación:** <br> - Permitir agregar y eliminar productos de favoritos. <br> - Los favoritos se almacenan en una sección del perfil. <br> - La lista persiste entre sesiones. <br> - Indicar cambios de estado o disponibilidad del producto. <br> - No permitir agregar productos propios. |  |  |  |
