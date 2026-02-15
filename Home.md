@@ -9,4 +9,4 @@
 
 ## 📌 Enlaces de la Wiki
 
-- [Historias de usuario + Prototipo Front](./Historias-de-Usuario-y-Prototipo-Front)
+- [Historias de usuario + Prototipo Front](./wiki/HUs---Prototipos)
