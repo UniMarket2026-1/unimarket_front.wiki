@@ -15,13 +15,13 @@ Este espacio centraliza la documentación técnica y funcional del proyecto.
 
 ## 📌 Navegación
 
-- [01 - Resumen del Proyecto](01-Resumen-del-Proyecto.md)
-- [02 - Justificaciones Técnicas y Arquitectura](02-Justificaciones-Tecnicas-y-Arquitectura.md)
-- [03 - Guía de Ejecución (Local y Docker)](03-Guia-de-Ejecucion.md)
-- [04 - Historias de Usuario + Prototipos Front](HUs---Prototipos.md)
-- [05 - Bono IA](04-Bono-IA.md)
-- [06 - Bono E2E (Implementación y Ejecución)](05-Bono-E2E.md)
-- [07 - Verificación de Cumplimiento de Rúbrica](06-Verificacion-de-Cumplimiento.md)
+- [01 - Resumen del Proyecto](https://github.com/UniMarket2026-1/unimarket_front/wiki/01-Resumen-del-Proyecto)
+- [02 - Justificaciones Técnicas y Arquitectura](https://github.com/UniMarket2026-1/unimarket_front/wiki/02-Justificaciones-Tecnicas-y-Arquitectura)
+- [03 - Guía de Ejecución (Local y Docker)](https://github.com/UniMarket2026-1/unimarket_front/wiki/03-Guia-de-Ejecucion)
+- [04 - Historias de Usuario + Prototipos Front](https://github.com/UniMarket2026-1/unimarket_front/wiki/HUs---Prototipos)
+- [05 - Bono IA](https://github.com/UniMarket2026-1/unimarket_front/wiki/05-Bono-IA)
+- [06 - Bono E2E (Implementación y Ejecución)](https://github.com/UniMarket2026-1/unimarket_front/wiki/06-Bono-E2E)
+- [07 - Verificación de Cumplimiento de Rúbrica](https://github.com/UniMarket2026-1/unimarket_front/wiki/07-Verificacion-de-Cumplimiento)
 
 ---
 
