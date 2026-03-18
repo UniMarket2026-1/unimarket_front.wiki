@@ -21,7 +21,6 @@ Este espacio centraliza la documentación técnica y funcional del proyecto.
 - [04 - Historias de Usuario + Prototipos Front](https://github.com/UniMarket2026-1/unimarket_front/wiki/HUs---Prototipos)
 - [05 - Bono IA](https://github.com/UniMarket2026-1/unimarket_front/wiki/05-Bono-IA)
 - [06 - Bono E2E (Implementación y Ejecución)](https://github.com/UniMarket2026-1/unimarket_front/wiki/06-Bono-E2E)
-- [07 - Verificación de Cumplimiento de Rúbrica](https://github.com/UniMarket2026-1/unimarket_front/wiki/07-Verificacion-de-Cumplimiento)
 
 ---
 
